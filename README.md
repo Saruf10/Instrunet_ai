@@ -14,6 +14,8 @@ interactive inference via a Streamlit UI
 
 This is an experimental / academic project, not a packaged library or production system.
 
+Dataset link: https://www.kaggle.com/datasets/urvishp80/irmas-training-data
+
 📜 Script Descriptions
 
 preprocess.py:
